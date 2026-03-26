@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+:root {
+  --background: #faf9f6;
+  --foreground: #1a1a1a;
+  --green-900: #0f2318;
+  --green-800: #18362a;
+  --green-700: #1d4a35;
+  --green-600: #267040;
+  --green-500: #2d8a4e;
+  --green-50: #eef6f1;
+  --charcoal: #141414;
+  --warm-white: #faf9f6;
+  --cream: #f4f2ed;
+  --border: #e2dfd8;
+  --gold: #b89a56;
+  --gold-light: #d4bc7a;
+  --sage: #8a9a8e;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-green-900: var(--green-900);
+  --color-green-800: var(--green-800);
+  --color-green-700: var(--green-700);
+  --color-green-600: var(--green-600);
+  --color-green-500: var(--green-500);
+  --color-green-50: var(--green-50);
+  --color-charcoal: var(--charcoal);
+  --color-warm-white: var(--warm-white);
+  --color-cream: var(--cream);
+  --color-border: var(--border);
+  --color-gold: var(--gold);
+  --color-gold-light: var(--gold-light);
+  --color-sage: var(--sage);
+  --font-sans: var(--font-geist-sans);
+  --font-serif: var(--font-playfair);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+::selection {
+  background: var(--green-800);
+  color: white;
+}
